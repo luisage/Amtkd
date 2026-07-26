@@ -81,9 +81,9 @@ function SidebarInner({
     /* Imagen de fondo + overlays */
     <div className="relative flex flex-col h-full overflow-hidden">
 
-      {/* Imagen de fondo — boxeador centrado */}
+      {/* Imagen de fondo — patrón decorativo */}
       <Image
-        src="/peleador.png"
+        src="/fondo-menu.png"
         alt=""
         fill
         className="object-cover object-center"
@@ -106,13 +106,13 @@ function SidebarInner({
           <Link href="/dashboard" className="flex items-center gap-3" onClick={onClose}>
             <Image
               src="/logo.jpeg"
-              alt="ACO Doyang"
+              alt="AMTKD Escuela Central"
               width={40}
               height={40}
               className="rounded-full ring-1 ring-[#D4A017]/50"
             />
             <div>
-              <p className="text-white font-bold text-sm leading-tight">ACO Doyang</p>
+              <p className="text-white font-bold text-sm leading-tight">AMTKD Escuela Central</p>
               <p className="text-[#D4A017] text-xs">Panel de control</p>
             </div>
           </Link>

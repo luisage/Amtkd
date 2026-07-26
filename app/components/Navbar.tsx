@@ -22,13 +22,13 @@ export default function Navbar() {
           <a href="#" className="flex items-center gap-3">
             <Image
               src="/logo.jpeg"
-              alt="ACO Doyang"
+              alt="AMTKD Escuela Central"
               width={44}
               height={44}
               className="rounded-full"
             />
             <span className="text-white font-bold text-lg leading-tight hidden sm:block">
-              ACO <span className="text-[#D4A017]">Doyang</span>
+              AMTKD <span className="text-[#D4A017]">Escuela Central</span>
             </span>
           </a>
 

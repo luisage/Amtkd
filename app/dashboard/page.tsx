@@ -6,11 +6,11 @@ export default async function DashboardHome() {
   return (
     <div>
       <div className="mb-8">
-        <h1 className="text-2xl font-extrabold text-gray-800">
+        <h1 className="text-2xl font-extrabold text-[#D4A017]">
           Bienvenido, <span className="text-[#C8102E]">{session?.nombre ?? session?.usuario}</span>
         </h1>
         <p className="text-gray-500 text-sm mt-1">
-          Panel de administración — ACO Doyang
+          Panel de administración — AMTKD Escuela Central
         </p>
       </div>
 

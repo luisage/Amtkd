@@ -30,13 +30,13 @@ export default function LoginPage() {
         <div className="flex flex-col items-center mb-8">
           <Image
             src="/logo.jpeg"
-            alt="ACO Doyang"
+            alt="AMTKD Escuela Central"
             width={80}
             height={80}
             className="rounded-full ring-2 ring-[#D4A017]/50 mb-4"
           />
           <h1 className="text-white text-2xl font-extrabold tracking-wide">
-            ACO <span className="text-[#D4A017]">Doyang</span>
+            AMTKD <span className="text-[#D4A017]">Escuela Central</span>
           </h1>
           <p className="text-gray-500 text-sm mt-1">Panel de administración</p>
         </div>
@@ -50,7 +50,7 @@ export default function LoginPage() {
         </div>
 
         <p className="text-center text-gray-600 text-xs mt-6">
-          © {new Date().getFullYear()} ACO Doyang · Taekwondo & Kickboxing
+          © {new Date().getFullYear()} AMTKD Escuela Central · Taekwondo
         </p>
       </div>
     </div>

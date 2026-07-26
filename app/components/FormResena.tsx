@@ -59,7 +59,7 @@ export default function FormResena() {
           id="comentario"
           name="comentario"
           rows={4}
-          placeholder="Cuéntanos tu experiencia en ACO Doyang..."
+          placeholder="Cuéntanos tu experiencia en AMTKD Escuela Central..."
           className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-[#D4A017] transition-colors resize-none"
           required
         />

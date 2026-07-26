@@ -53,7 +53,7 @@ export default function TiendaClient({ dulcesIniciales, role }: Props) {
     <div className="p-4 sm:p-6 max-w-5xl mx-auto">
       {/* Encabezado */}
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-gray-800">Tienda</h1>
+        <h1 className="text-2xl font-bold text-[#D4A017]">Tienda</h1>
         <p className="text-gray-500 text-sm mt-0.5">Gestión de dulces y registro de ventas</p>
       </div>
 

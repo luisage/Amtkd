@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ACO Doyang — Taekwondo & Kickboxing",
+  title: "AMTKD Escuela Central — Taekwondo",
   description:
-    "Escuela de Taekwondo y Kickboxing en Atitalaquia, Hidalgo. Formando campeones desde 1993.",
+    "Escuela de Taekwondo en Atitalaquia, Hidalgo. Formando campeones desde 1993.",
 };
 
 export default function RootLayout({

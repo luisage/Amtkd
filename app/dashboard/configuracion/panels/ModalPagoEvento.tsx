@@ -59,7 +59,7 @@ function construirMensaje(nombreAlumno: string, eventoNombre: string, pago: Ulti
       `• Evento: *${eventoNombre}*\n` +
       `• Monto pagado: *${montoFmt}*\n` +
       `• Estado: Completado ✅\n\n` +
-      `¡Gracias por su pago! 🥋\n_ACO Doyang_`
+      `¡Gracias por su pago! 🥋\n_AMTKD Escuela Central_`
     );
   }
   return (
@@ -69,7 +69,7 @@ function construirMensaje(nombreAlumno: string, eventoNombre: string, pago: Ulti
     `• Abono registrado: *${montoFmt}*\n` +
     `• Saldo pendiente: *${faltaFmt}*\n` +
     `• Estado: Pago parcial ⚠️\n\n` +
-    `Le recordamos cubrir el saldo a la brevedad. 🙏\n_ACO Doyang_`
+    `Le recordamos cubrir el saldo a la brevedad. 🙏\n_AMTKD Escuela Central_`
   );
 }
 

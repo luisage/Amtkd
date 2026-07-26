@@ -21,7 +21,7 @@ export default function ReportesPage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-extrabold text-gray-800 mb-1">Reportes</h1>
+      <h1 className="text-2xl font-extrabold text-[#D4A017] mb-1">Reportes</h1>
       <p className="text-gray-500 text-sm mb-8">Estadísticas y reportes de la escuela</p>
 
       <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">

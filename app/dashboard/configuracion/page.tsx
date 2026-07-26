@@ -6,7 +6,7 @@ export default async function ConfiguracionPage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-extrabold text-gray-800 mb-1">Configuración</h1>
+      <h1 className="text-2xl font-extrabold text-[#D4A017] mb-1">Configuración</h1>
       <p className="text-gray-500 text-sm mb-6">Gestiona el contenido del sistema</p>
       <ConfiguracionClient role={session?.role ?? ""} />
     </div>

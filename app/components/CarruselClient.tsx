@@ -34,7 +34,7 @@ export default function CarruselClient({ imagenes }: { imagenes: Imagen[] }) {
         >
           <Image
             src={img.url}
-            alt={img.nombre ?? "ACO Doyang"}
+            alt={img.nombre ?? "AMTKD Escuela Central"}
             fill
             className="object-cover object-top"
             priority={idx === 0}
@@ -47,10 +47,10 @@ export default function CarruselClient({ imagenes }: { imagenes: Imagen[] }) {
       {/* Hero text */}
       <div className="absolute inset-0 flex flex-col items-center justify-end pb-20 px-4 text-center">
         <h1 className="text-white text-3xl sm:text-5xl lg:text-6xl font-extrabold drop-shadow-lg">
-          ACO <span className="text-[#D4A017]">Doyang</span>
+          AMTKD <span className="text-[#D4A017]">Escuela Central</span>
         </h1>
         <p className="text-white/90 text-base sm:text-xl mt-2 drop-shadow font-medium">
-          Taekwondo · Kickboxing · Desde 1993
+          Taekwondo · Desde 1993
         </p>
         <a
           href="#info"

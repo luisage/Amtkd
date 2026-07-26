@@ -26,7 +26,7 @@ async function main() {
       usuario,
       password: hashedPassword,
       nombre: "Administrador",
-      apellido: "ACO",
+      apellido: "AMTKD",
       role: "SUPERADMIN",
     },
   });

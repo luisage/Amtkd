@@ -2,8 +2,8 @@
 import { useState } from "react";
 
 const MAPS_URL = "https://maps.app.goo.gl/8uJjLy3WwU8wBEcy9?g_st=aw";
-const TEL      = "7298520043";
-const TEL_DISPLAY = "729 852 0043";
+const TEL      = "7717772582";
+const TEL_DISPLAY = "771 777 2582";
 
 function IcoPin() {
   return (
@@ -120,10 +120,10 @@ export default function InfoEscuela() {
         {/* Dirección */}
         <Card icon={<IcoPin />} color="#c8102e" label="Dirección">
           <div style={{ fontWeight: 600, color: "#fff", fontSize: 16, marginBottom: 6 }}>
-            Av del Norte No. 64
+            Calle Zaragoza #23
           </div>
-          <div>3er Piso, Tlaminulpa</div>
-          <div>Atitalaquia, Hidalgo</div>
+          <div>Colonia El Carmen</div>
+          <div>Ixmiquilpan, Hidalgo</div>
           <a
             href={MAPS_URL}
             target="_blank"
@@ -141,7 +141,7 @@ export default function InfoEscuela() {
             {TEL_DISPLAY}
           </div>
           <div style={{ fontSize: 13, color: "rgba(255,255,255,0.45)", lineHeight: 1.6 }}>
-            Llámanos para agendar<br />tu clase de prueba gratuita
+            Agenda hoy tu clase muestra.
           </div>
           <a
             href={`tel:${TEL}`}
@@ -161,33 +161,13 @@ export default function InfoEscuela() {
                 🥋 Taekwondo
               </div>
               <div style={{ color: "rgba(255,255,255,0.6)", fontSize: 13, marginBottom: 2 }}>
-                Lunes, miércoles y viernes
+                Lunes a Viernes
               </div>
               <div style={{ color: "#fff", fontWeight: 600, fontSize: 14 }}>
-                5 a 9 pm
+                A partir de las 5 de la tarde
               </div>
               <div style={{ color: "rgba(255,255,255,0.45)", fontSize: 12 }}>
-                Grupos de acuerdo a edad
-              </div>
-            </div>
-            <div style={{ width: "100%", height: 1, background: "rgba(255,255,255,0.07)" }} />
-            {/* Kickboxing */}
-            <div>
-              <div style={{ fontSize: 13, color: "#c9a227", fontWeight: 800, letterSpacing: 0.5, marginBottom: 4 }}>
-                🥊 Kickboxing
-              </div>
-              <div style={{ color: "rgba(255,255,255,0.6)", fontSize: 13, marginBottom: 6 }}>
-                Martes, jueves y sábados
-              </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                <div>
-                  <span style={{ color: "#fff", fontWeight: 600, fontSize: 14 }}>6 a 7 pm</span>
-                  <span style={{ color: "rgba(255,255,255,0.45)", fontSize: 12, marginLeft: 6 }}>Infantil</span>
-                </div>
-                <div>
-                  <span style={{ color: "#fff", fontWeight: 600, fontSize: 14 }}>7 a 8 pm</span>
-                  <span style={{ color: "rgba(255,255,255,0.45)", fontSize: 12, marginLeft: 6 }}>Adultos</span>
-                </div>
+                (dependiendo edades y grados)
               </div>
             </div>
           </div>
