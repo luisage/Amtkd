@@ -24,7 +24,7 @@ export default function Hero() {
     <section className="relative w-full h-[calc(100vh-4rem)] overflow-hidden bg-black">
       {/* Video de fondo */}
       <video
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover object-right sm:object-center"
         autoPlay
         loop
         muted
