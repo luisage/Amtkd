@@ -40,25 +40,8 @@ export default function CarruselClient({ imagenes }: { imagenes: Imagen[] }) {
             priority={idx === 0}
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60" />
         </div>
       ))}
-
-      {/* Hero text */}
-      <div className="absolute inset-0 flex flex-col items-center justify-end pb-20 px-4 text-center">
-        <h1 className="text-white text-3xl sm:text-5xl lg:text-6xl font-extrabold drop-shadow-lg">
-          AMTKD <span className="text-[#D4A017]">Escuela Central</span>
-        </h1>
-        <p className="text-white/90 text-base sm:text-xl mt-2 drop-shadow font-medium">
-          Taekwondo · Desde 1993
-        </p>
-        <a
-          href="#info"
-          className="mt-6 px-8 py-3 bg-[#C8102E] hover:bg-[#a00d24] text-white font-bold rounded-full text-sm sm:text-base transition-colors shadow-lg"
-        >
-          Conoce más
-        </a>
-      </div>
 
       {/* Prev / Next */}
       <button

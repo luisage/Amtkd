@@ -1,6 +1,7 @@
 export const dynamic = "force-dynamic";
 
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import Carrusel from "./components/Carrusel";
 import InfoEscuela from "./components/InfoEscuela";
 import Novedades from "./components/Novedades";
@@ -14,8 +15,9 @@ export default function Home() {
     <>
       <Navbar />
       <main className="pt-16">
-        <Carrusel />
+        <Hero />
         <InfoEscuela />
+        <Carrusel />
         <Novedades />
         <Videos />
         <Productos />
