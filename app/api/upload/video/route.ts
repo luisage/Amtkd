@@ -19,7 +19,7 @@ export async function POST(req: NextRequest) {
         .upload_stream(
           {
             resource_type: "video",
-            folder: "aco/videos",
+            folder: "amtkd/videos",
             // Reduce tamaño manteniendo buena definición
             quality: "auto:good",
             video_codec: "auto",

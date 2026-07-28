@@ -12,7 +12,7 @@ export async function GET() {
   if (!session) return Response.json({ error: "No autorizado" }, { status: 401 });
 
   const timestamp = Math.round(Date.now() / 1000);
-  const folder    = "aco/videos";
+  const folder    = "amtkd/videos";
 
   const signature = cloudinary.utils.api_sign_request(
     { folder, timestamp },

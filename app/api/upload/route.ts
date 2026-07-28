@@ -17,7 +17,7 @@ export async function POST(req: NextRequest) {
     const result = await new Promise<{ secure_url: string; public_id: string }>(
       (resolve, reject) => {
         cloudinary.uploader
-          .upload_stream({ folder: "aco/productos" }, (error, res) => {
+          .upload_stream({ folder: "amtkd/productos" }, (error, res) => {
             if (error || !res) reject(error ?? new Error("Sin respuesta de Cloudinary"));
             else resolve(res);
           })
