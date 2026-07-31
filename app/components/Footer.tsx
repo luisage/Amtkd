@@ -17,7 +17,6 @@ export default function Footer() {
               />
               <div>
                 <p className="text-white font-bold text-base leading-tight">AMTKD Escuela Central</p>
-                <p className="text-[#D4A017] text-xs">Desde 1993</p>
               </div>
             </div>
             <p className="text-gray-500 text-xs leading-relaxed text-center sm:text-left">

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-const MAPS_URL = "https://maps.app.goo.gl/8uJjLy3WwU8wBEcy9?g_st=aw";
+const MAPS_URL = "https://maps.app.goo.gl/Nk8SGFx4XaBgSdWd6?g_st=aw";
 const TEL      = "7717772582";
 const TEL_DISPLAY = "771 777 2582";
 
